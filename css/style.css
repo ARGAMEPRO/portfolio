@@ -620,3 +620,39 @@ button.btn{font:inherit;font-weight:600;cursor:pointer}
   .badge{padding:8px 14px}
 }
 
+
+/* демо-макеты: кофейни */
+.pv-mor{position:relative;min-height:236px;overflow:hidden;
+  background:linear-gradient(160deg,#f6ecdd 0%,#eedcc4 100%);padding:0}
+.pv-mor .pv-top{position:absolute;left:14px;top:14px;margin:0;z-index:3}
+.pv-mor .pv-top i{background:rgba(90,60,30,.22)}
+.mor-hero{position:absolute;left:22px;top:52px;display:flex;flex-direction:column;gap:6px}
+.mor-logo{font-family:'Manrope',sans-serif;font-weight:800;font-size:20px;letter-spacing:-.02em;color:#5a3b1e}
+.mor-line{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#a07a52;
+  font-family:'JetBrains Mono',monospace}
+.mor-row{position:absolute;left:22px;bottom:22px;display:flex;gap:8px}
+.mor-row i{width:56px;height:38px;border-radius:10px;background:rgba(255,255,255,.5);
+  border:1px solid rgba(120,80,40,.14)}
+.mor-bunny,.mor-fox{position:absolute;bottom:-6px;border-radius:50% 50% 46% 46%;
+  border:1px solid rgba(120,80,40,.16)}
+.mor-bunny{right:82px;width:64px;height:86px;background:#fffaf2}
+.mor-bunny::before,.mor-bunny::after{content:"";position:absolute;top:-26px;width:14px;height:36px;
+  border-radius:8px;background:#fffaf2;border:1px solid rgba(120,80,40,.14)}
+.mor-bunny::before{left:12px;transform:rotate(-8deg)}
+.mor-bunny::after{right:12px;transform:rotate(8deg)}
+.mor-fox{right:14px;width:74px;height:78px;background:#e2835b}
+.mor-fox::before,.mor-fox::after{content:"";position:absolute;top:-12px;width:26px;height:26px;
+  background:#e2835b;border-radius:6px 22px 6px 22px}
+.mor-fox::before{left:-2px;transform:rotate(-14deg)}
+.mor-fox::after{right:-2px;transform:rotate(14deg) scaleX(-1)}
+
+.pv-coffee{position:relative;min-height:236px;background:radial-gradient(120% 120% at 30% 10%,#20242b 0%,#0b0d10 70%);padding:0}
+.pv-coffee .pv-top{position:absolute;left:14px;top:14px;margin:0;z-index:3}
+.cof-grid{position:absolute;inset:46px 16px 16px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cof-card{border-radius:14px;padding:12px 10px;display:flex;flex-direction:column;justify-content:space-between;
+  border:1px solid rgba(255,255,255,.08);font-family:'Manrope',sans-serif}
+.cof-card span{font-size:11px;font-weight:700;letter-spacing:-.01em}
+.cof-card b{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:400;opacity:.7}
+.cof-a{background:#0d1220;color:#f2b35c}
+.cof-b{background:#fbf4ea;color:#b4571f}
+.cof-c{background:#fff7f1;color:#c4344f}
