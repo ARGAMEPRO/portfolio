@@ -656,3 +656,39 @@ button.btn{font:inherit;font-weight:600;cursor:pointer}
 .cof-a{background:#0d1220;color:#f2b35c}
 .cof-b{background:#fbf4ea;color:#b4571f}
 .cof-c{background:#fff7f1;color:#c4344f}
+
+/* демо-макеты: кондитерские */
+.pv-nebo{position:relative;min-height:236px;overflow:hidden;padding:0;
+  background:linear-gradient(165deg,#a9e2fb 0%,#9EDEFA 55%,#8fd2f4 100%)}
+.pv-nebo .pv-top{position:absolute;left:14px;top:14px;margin:0;z-index:3}
+.pv-nebo .pv-top i{background:rgba(20,70,95,.22)}
+.nebo-hero{position:absolute;left:0;right:0;top:50%;transform:translateY(-52%);
+  display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;z-index:2}
+.nebo-logo{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;
+  font-size:42px;line-height:.9;color:#fff;letter-spacing:.01em}
+.nebo-line{font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  font-family:'JetBrains Mono',monospace;color:rgba(23,78,105,.75)}
+.nebo-pill{margin-top:4px;background:#f5839f;color:#fff;border-radius:999px;
+  font-size:11px;font-weight:700;padding:7px 16px;letter-spacing:.01em}
+.nebo-dot{position:absolute;border-radius:50%;border:3px solid #fff;
+  box-shadow:0 6px 14px rgba(30,80,110,.18)}
+.nebo-dot-a{width:58px;height:58px;left:22px;top:56px;background:#f9c2d2}
+.nebo-dot-b{width:44px;height:44px;right:26px;top:44px;background:#ffe4a8}
+.nebo-dot-c{width:36px;height:36px;left:34px;bottom:26px;background:#bfe9d8}
+
+.pv-tort{position:relative;min-height:236px;overflow:hidden;padding:0;
+  background:linear-gradient(160deg,#fff6ef 0%,#fbe9dc 100%)}
+.pv-tort .pv-top{position:absolute;left:14px;top:14px;margin:0;z-index:3}
+.pv-tort .pv-top i{background:rgba(120,70,30,.2)}
+.tort-hero{position:absolute;left:22px;top:48px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.tort-logo{font-family:'Manrope',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em;
+  text-transform:uppercase;color:#1d1d1d;line-height:1}
+.tort-line{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;
+  text-transform:uppercase;color:#a2765a}
+.tort-pill{align-self:flex-start;margin-top:6px;background:#fc7395;color:#fff;border-radius:999px;
+  font-size:11px;font-weight:700;padding:7px 15px}
+.tort-card{position:absolute;border-radius:12px;border:3px solid #fff;
+  box-shadow:0 8px 18px rgba(120,70,30,.14)}
+.tort-card-a{width:64px;height:78px;right:24px;bottom:20px;background:#f77205;transform:rotate(-6deg)}
+.tort-card-b{width:52px;height:64px;right:74px;bottom:34px;background:#6fccdb;transform:rotate(5deg)}
+.tort-card-c{width:40px;height:50px;right:20px;top:52px;background:#ffe0cf;transform:rotate(8deg)}
