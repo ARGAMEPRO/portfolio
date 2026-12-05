@@ -165,10 +165,11 @@ button.btn{font:inherit;font-weight:600;cursor:pointer}
 .work{
   border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
   background:var(--panel);transition:transform .3s,border-color .3s;
+  display:flex;flex-direction:column;
 }
 .work:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.22)}
 .work-wide{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;align-items:stretch}
-.work-body{padding:24px 26px 26px}
+.work-body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
 .work-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
 .work-top h3{font-size:21px;font-weight:800;letter-spacing:-.02em}
 .year{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--dim)}
@@ -180,7 +181,7 @@ button.btn{font:inherit;font-weight:600;cursor:pointer}
   padding:5px 10px;border:1px solid var(--line);border-radius:999px;
 }
 .work-foot{
-  margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.07);
+  margin-top:auto;padding-top:16px;border-top:1px solid rgba(255,255,255,.07);
   font-size:12.5px;line-height:1.45;color:var(--dim);
 }
 .work-foot a{color:#f1f2f5;border-bottom:1px solid rgba(255,255,255,.35);transition:color .2s,border-color .2s}
