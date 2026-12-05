@@ -1,3 +1,25 @@
+
+/* заставка: логотип, пауза, потом страница */
+(function(){
+  var boot = document.getElementById('boot');
+  if (!boot) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var seen = false;
+  try { seen = sessionStorage.getItem('arsusha-boot') === '1'; } catch (e) {}
+  if (reduce || seen) { boot.parentNode.removeChild(boot); return; }
+  document.documentElement.classList.add('is-booting');
+  try { sessionStorage.setItem('arsusha-boot','1'); } catch (e) {}
+  setTimeout(function(){
+    boot.classList.add('is-lift');
+    document.documentElement.classList.add('is-revealing');
+  }, 1400);
+  setTimeout(function(){
+    if (boot.parentNode) boot.parentNode.removeChild(boot);
+    document.documentElement.classList.remove('is-booting');
+    document.documentElement.classList.remove('is-revealing');
+  }, 2300);
+})();
+
 (function () {
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {

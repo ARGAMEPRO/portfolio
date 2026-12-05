@@ -696,3 +696,50 @@ button.btn{font:inherit;font-weight:600;cursor:pointer}
 .tort-card-a{width:64px;height:78px;right:24px;bottom:20px;background:#f77205;transform:rotate(-6deg)}
 .tort-card-b{width:52px;height:64px;right:74px;bottom:34px;background:#6fccdb;transform:rotate(5deg)}
 .tort-card-c{width:40px;height:50px;right:20px;top:52px;background:#ffe0cf;transform:rotate(8deg)}
+
+/* ---------- заставка ---------- */
+.boot{
+  position:fixed;inset:0;z-index:300;background:var(--bg,#07070a);
+  display:grid;place-items:center;overflow:hidden;pointer-events:auto;
+  transition:transform .9s cubic-bezier(.76,0,.24,1);
+  transform:translateY(0);will-change:transform;
+  animation:bootFallback .01s linear 3.4s forwards;
+}
+.boot.is-lift{transform:translateY(-101%)}
+.boot-grid{
+  position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:72px 72px;
+  -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 20%,transparent 78%);
+  mask-image:radial-gradient(circle at 50% 50%,#000 20%,transparent 78%);
+}
+.boot-in{position:relative;text-align:center;padding:0 24px}
+.boot-tag{
+  font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:#6d6e7a;margin-bottom:18px;opacity:0;animation:bootUp .6s ease .12s forwards;
+}
+.boot-mark{
+  font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(52px,9.6vw,112px);
+  letter-spacing:-.045em;line-height:1;color:#f3f4f7;
+  opacity:0;filter:blur(7px);transform:translateY(14px) scale(.985);
+  animation:bootMark .9s cubic-bezier(.22,1,.36,1) .16s forwards;
+}
+.boot-mark span{color:#f3f4f7}
+.boot-bar{width:170px;height:1px;background:rgba(255,255,255,.14);margin:26px auto 0;overflow:hidden}
+.boot-bar i{display:block;height:1px;width:0;background:#f3f4f7;animation:bootBar 1.15s cubic-bezier(.5,0,.2,1) .12s forwards}
+.boot-note{
+  font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;
+  color:#5a5b66;margin-top:16px;opacity:0;animation:bootUp .6s ease .5s forwards;
+}
+@keyframes bootMark{to{opacity:1;filter:blur(0);transform:none}}
+@keyframes bootUp{to{opacity:1}}
+@keyframes bootBar{to{width:100%}}
+@keyframes bootFallback{to{opacity:0;visibility:hidden;pointer-events:none}}
+html.is-booting,html.is-booting body{overflow:hidden}
+html.is-booting .top,html.is-booting main,html.is-booting .foot{opacity:0;transform:translateY(10px)}
+html .top,html main,html .foot{transition:opacity .8s ease,transform .8s ease}
+html.is-revealing .top,html.is-revealing main,html.is-revealing .foot{opacity:1;transform:none;transition-delay:.12s}
+@media (prefers-reduced-motion:reduce){
+  .boot{display:none}
+}

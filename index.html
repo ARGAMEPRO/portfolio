@@ -1,28 +1,38 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>arsusha.dev</title>
-<meta name="description" content="arsusha — псевдоним Арсения. Сайты, интерфейсы на React и небольшие сервисы на Python: от вёрстки до базы и запуска.">
+<meta name="description" content="arsusha is Arseny's alias. Websites, React interfaces and small Python services — from markup to database and launch.">
 <meta name="theme-color" content="#07070a">
-<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="assets/favicon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="image_src" href="https://argamepro.github.io/portfolio/assets/og.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://argamepro.github.io/portfolio/">
 <meta property="og:site_name" content="arsusha">
 <meta property="og:title" content="arsusha.dev">
-<meta property="og:description" content="Сайты, интерфейсы на React и небольшие сервисы на Python. От вёрстки до базы и запуска.">
+<meta property="og:description" content="Websites, React interfaces and small Python services. From markup to database and launch.">
 <meta property="og:image" content="https://argamepro.github.io/portfolio/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=9">
+<link rel="stylesheet" href="../css/style.css?v=10">
 </head>
 <body>
+
+<div class="boot" id="boot" aria-hidden="true">
+  <div class="boot-grid"></div>
+  <div class="boot-in">
+    <p class="boot-tag">portfolio</p>
+    <p class="boot-mark">arsusha<span>*</span></p>
+    <p class="boot-bar"><i></i></p>
+    <p class="boot-note">sites · interfaces · bots</p>
+  </div>
+</div>
 
 <div class="bg">
   <div class="bg-grid"></div>
@@ -33,43 +43,42 @@
 
 <header class="top">
   <a class="badge" href="#top" aria-label="arsusha">
-    <img class="badge-logo" src="assets/logo-arsusha.png" width="64" height="19" alt="arsusha">
+    <img class="badge-logo" src="../assets/logo-arsusha.png" width="64" height="19" alt="arsusha">
   </a>
   <nav class="nav">
-    <a href="#works">работы</a>
-    <a href="#about">обо мне</a>
-    <a href="#contact">контакты</a>
-    <a class="lang" href="en/" hreflang="en">en</a>
+    <a href="#works">work</a>
+    <a href="#about">about</a>
+    <a href="#contact">contact</a>
+    <a class="lang" href="../" hreflang="ru">ru</a>
   </nav>
 </header>
 
 <main id="top">
 
   <section class="hero">
-    <p class="eyebrow reveal">веб-разработка</p>
+    <p class="eyebrow reveal">web development</p>
     <h1 class="reveal">
-      Сайты и сервисы
-      <span class="hand">с нуля и до запуска</span>
+      Websites and services
+      <span class="hand">from scratch to launch</span>
     </h1>
     <p class="lead reveal">
-      Меня зовут Арсений, arsusha — это псевдоним. Собираю сайты, интерфейсы на React и небольшие
-      сервисы на Python.
-      От вёрстки и логики на клиенте до базы данных и публикации на хостинге.
+      My name is Arseny, arsusha is a pseudonym. I build websites, React interfaces and small
+      Python services. From markup and client logic to the database and deployment.
     </p>
     <div class="actions reveal">
-      <a class="btn btn-primary" href="#works">Смотреть работы</a>
-      <a class="btn btn-ghost" href="#contact">Контакты</a>
+      <a class="btn btn-primary" href="#works">See the work</a>
+      <a class="btn btn-ghost" href="#contact">Contacts</a>
     </div>
 
     <ul class="facts reveal">
-      <li><b>03</b><span>года пишу код</span></li>
-      <li><b>06</b><span>проектов в работе</span></li>
-      <li><b>1</b><span>человек в команде</span></li>
+      <li><b>03</b><span>years writing code</span></li>
+      <li><b>06</b><span>projects in work</span></li>
+      <li><b>1</b><span>person on the team</span></li>
     </ul>
   </section>
 
   <section class="strip reveal">
-    <span class="strip-title">Стек</span>
+    <span class="strip-title">Stack</span>
     <ul class="stack">
       <li>HTML</li>
       <li>CSS</li>
@@ -89,77 +98,77 @@
   <section class="cards reveal">
     <article class="card">
       <span class="ico">⌘</span>
-      <h3>Чистый код</h3>
-      <p>Без конструкторов и лишних библиотек. Проект открывается, собирается и живёт на любом хостинге.</p>
+      <h3>Clean code</h3>
+      <p>No page builders, no extra libraries. The project opens, builds and runs on any hosting.</p>
     </article>
     <article class="card">
       <span class="ico">▭</span>
-      <h3>Адаптив</h3>
-      <p>Проверяю на телефоне, планшете и десктопе. Не «съезжает» на узком экране.</p>
+      <h3>Responsive</h3>
+      <p>Checked on phone, tablet and desktop. Nothing shifts on a narrow screen.</p>
     </article>
     <article class="card">
       <span class="ico">◎</span>
-      <h3>Скорость</h3>
-      <p>Лёгкие страницы, оптимизированные картинки и шрифты. Ничего лишнего в загрузке.</p>
+      <h3>Speed</h3>
+      <p>Light pages, optimised images and fonts. Nothing extra in the payload.</p>
     </article>
     <article class="card">
       <span class="ico">↗</span>
-      <h3>Под ключ</h3>
-      <p>Вёрстка, подключение формы, домен, хостинг, метрика. Дальше вы правите сами.</p>
+      <h3>Turnkey</h3>
+      <p>Markup, form setup, domain, hosting, analytics. After that you edit it yourself.</p>
     </article>
   </section>
 
   <section class="about" id="about">
     <div class="about-text reveal">
-      <p class="eyebrow">обо мне</p>
-      <h2>Делаю сам,<br><span class="hand">от начала до конца</span></h2>
+      <p class="eyebrow">about</p>
+      <h2>I build it myself,<br><span class="hand">start to finish</span></h2>
       <p>
-        Начинал с небольших программ для себя: скрипты, боты, страницы. Потом перешёл к проектам,
-        где нужен не один файл, а связка: интерфейс, сервер, база, запуск.
+        I started with small programs for myself: scripts, bots, pages. Then moved to projects
+        that need more than one file — interface, server, database, launch.
       </p>
       <p>
-        Работаю без команды. Сам разбираюсь в задаче, выбираю стек, пишу код, проверяю и поддерживаю
-        то, что сделал. Если задача не моя — говорю об этом сразу, а не берусь за всё подряд.
+        I work alone. I figure out the task, pick the stack, write the code, test and maintain what
+        I built. If a job isn't mine, I say so right away instead of taking everything that comes.
       </p>
       <ul class="check">
-        <li>Вёрстка по макету и с нуля</li>
-        <li>Интерфейсы на React с роутингом и API</li>
-        <li>Серверная часть на Python</li>
-        <li>Боты, интеграции, автоматизация</li>
-        <li>Холсты и редакторы прямо в браузере</li>
+        <li>Markup from a design or from scratch</li>
+        <li>React interfaces with routing and APIs</li>
+        <li>Python backend</li>
+        <li>Bots, integrations, automation</li>
+        <li>Canvas tools and editors in the browser</li>
       </ul>
     </div>
     <aside class="about-card reveal">
-      <div class="avatar"><img src="assets/logo-mark.svg" width="28" height="28" alt=""></div>
-      <div class="about-card-row"><span>Формат</span><b>удалённо</b></div>
-      <div class="about-card-row"><span>Связь</span><b>Telegram</b></div>
-      <p class="about-note">Беру задачи целиком и отвечаю в течение дня.</p>
+      <div class="avatar"><img src="../assets/logo-mark.svg" width="28" height="28" alt=""></div>
+      <div class="about-card-row"><span>Format</span><b>remote</b></div>
+      <div class="about-card-row"><span>Contact</span><b>Telegram</b></div>
+      <p class="about-note">I take whole tasks and reply within a day.</p>
     </aside>
   </section>
 
   <section class="works" id="works">
     <div class="works-head reveal">
-      <p class="eyebrow">работы</p>
-      <h2>Двадцать шесть проектов,<br><span class="hand">которые я собрал</span></h2>
+      <p class="eyebrow">work</p>
+      <h2>Twenty-six projects,<br><span class="hand">built by me</span></h2>
     </div>
 
     <div class="grid">
 
       <article class="work work-wide reveal">
         <div class="preview has-img tall">
-          <img class="preview-img" src="assets/kwork/space/board.png" alt="Холст «Пространство» с блоками и связями" loading="lazy">
-          <span class="preview-caption">холст · связи · автосохранение</span>
+          <img class="preview-img" src="../assets/kwork/space/board.png" alt="The Space board with blocks and links" loading="lazy">
+          <span class="preview-caption">canvas · links · autosave</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Пространство</h3><span class="year">2026</span></div>
-          <p class="work-sub">Заказ клиента · холст для контента</p>
-          <p>Клиенту нужен был блокнот для контента: доска, куда падают фото, видео и текст.
-            Механику собрал под заказ, оформление переделал под этот сайт — тёмное стекло,
-            тонкие линии, та же типографика. Блоки двигаются, соединяются линиями, текст
-            правится прямо на холсте. Есть серверная версия на SQLite: один холст открывается
-            у нескольких людей по ссылке.</p>
+          <div class="work-top"><h3>Space</h3><span class="year">2026</span></div>
+          <p class="work-sub">Client order · content canvas</p>
+          <p>The client needed a notebook for content: a board for photos, video and text.
+            I built the mechanics for the order and reworked the look for this site — dark
+            glass, thin lines, the same type. Blocks move, connect with lines, text edits
+            right on the canvas. A SQLite server version lets several people open one board
+            by link.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node</li><li>SQLite</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/space/" target="_blank" rel="noopener">Открыть холст</a> · <a href="https://github.com/ARGAMEPRO/space" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/space/" target="_blank" rel="noopener">Open the canvas</a> · <a href="https://github.com/ARGAMEPRO/space" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
@@ -178,11 +187,11 @@
         </div>
         <div class="work-body">
           <div class="work-top"><h3>КЕДР</h3><span class="year">2026</span></div>
-          <p class="work-sub">Система мониторинга лесных пожаров</p>
-          <p>Детекция огня и дыма на фото, видео и RTSP, карта очагов, расчёт распространения с учётом ветра и рельефа, PDF-донесения. Собран целиком: сервер, интерфейс, Docker.</p>
+          <p class="work-sub">Wildfire monitoring system</p>
+          <p>Fire and smoke detection on photos, video and RTSP streams, a map of hotspots, spread modelling with wind and terrain, PDF reports. Built end to end: server, interface, Docker.</p>
           <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>YOLOv11</li><li>MapLibre</li></ul>
-          <p class="work-note">Проект активно ищет спонсоров или покупателей. Готов обсудить условия и передачу.</p>
-          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/KEDER" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-note">The project is actively looking for sponsors or buyers. Open to discussing terms and handover.</p>
+          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/KEDER" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
@@ -194,10 +203,10 @@
         </div>
         <div class="work-body">
           <div class="work-top"><h3>F.R.I.D.A.Y.</h3><span class="year">2026</span></div>
-          <p class="work-sub">Голосовой ассистент</p>
-          <p>Понимает команды, открывает программы и сайты, помнит контекст, отвечает голосом. Работает на Windows, macOS и Linux, есть Telegram-бот.</p>
+          <p class="work-sub">Voice assistant</p>
+          <p>Understands commands, opens apps and websites, keeps context, answers by voice. Runs on Windows, macOS and Linux, has a Telegram bot.</p>
           <ul class="tags"><li>Python</li><li>Web Speech</li><li>Telegram</li></ul>
-          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/friday" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/friday" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
@@ -209,11 +218,11 @@
           <div class="bubble left small">склад: 14 позиций</div>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Учёт заказов</h3><span class="year">2025</span></div>
-          <p class="work-sub">Telegram-бот для мастерской</p>
-          <p>Бот принимает заявки, ведёт статусы и склад, выгружает отчёты в Excel. Панель для владельца — в браузере.</p>
+          <div class="work-top"><h3>Order tracking</h3><span class="year">2025</span></div>
+          <p class="work-sub">Telegram bot for a workshop</p>
+          <p>The bot takes requests, tracks statuses and stock, exports reports to Excel. The owner's panel runs in the browser.</p>
           <ul class="tags"><li>Python</li><li>aiogram</li><li>SQLite</li><li>Flask</li></ul>
-          <p class="work-foot muted">Репозитория нет: писал под конкретную мастерскую, код у заказчика. Покажу по запросу.</p>
+          <p class="work-foot muted">No repo: written for one specific workshop, the code belongs to the client. Happy to show it on request.</p>
         </div>
       </article>
 
@@ -226,11 +235,11 @@
           <div class="pv-caption">+21,4 °C · 48 %</div>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Метеостанция</h3><span class="year">2025</span></div>
-          <p class="work-sub">ESP32 и домашний сервер</p>
-          <p>Датчики температуры, влажности и давления, графики за неделю и месяц, уведомления в Telegram при выходе за пороги.</p>
+          <div class="work-top"><h3>Weather station</h3><span class="year">2025</span></div>
+          <p class="work-sub">ESP32 and a home server</p>
+          <p>Temperature, humidity and pressure sensors, weekly and monthly charts, Telegram alerts when values go out of range.</p>
           <ul class="tags"><li>ESP32</li><li>C++</li><li>PlatformIO</li><li>Python</li></ul>
-          <p class="work-foot muted">Писал для дома, в открытый доступ не выкладывал. Код и работу покажу по запросу.</p>
+          <p class="work-foot muted">Built for my own home, never published. I can show the code and the working setup on request.</p>
         </div>
       </article>
 
@@ -238,17 +247,17 @@
         <div class="preview pv-widget">
           <div class="pv-top"><i></i><i></i><i></i></div>
           <div class="widget-card">
-            <span class="w-title">Витрина</span>
+            <span class="w-title">Showcase</span>
             <div class="w-lines"><i></i><i></i></div>
-            <span class="w-btn">Открыть</span>
+            <span class="w-btn">Open</span>
           </div>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Виджеты Telegram</h3><span class="year">2026</span></div>
-          <p class="work-sub">Витрина Bot API</p>
-          <p>Демо новых возможностей: rich-сообщения, виджеты с HTML внутри чата, опросы и эфемерные сообщения.</p>
+          <div class="work-top"><h3>Telegram widgets</h3><span class="year">2026</span></div>
+          <p class="work-sub">A Bot API showcase</p>
+          <p>A demo of new features: rich messages, HTML widgets inside the chat, polls and ephemeral messages.</p>
           <ul class="tags"><li>Python</li><li>Bot API</li><li>HTML</li></ul>
-          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/telegram-widget-bot" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/telegram-widget-bot" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
       <article class="work reveal">
@@ -264,31 +273,31 @@
           </svg>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Дашборд метрик</h3><span class="year">2025</span></div>
-          <p class="work-sub">React, графики и фильтры</p>
-          <p>Сводка за период: карточки с цифрами, график, фильтр по датам и источникам. Данные с API, состояния загрузки и пустого ответа проработаны.</p>
+          <div class="work-top"><h3>Metrics dashboard</h3><span class="year">2025</span></div>
+          <p class="work-sub">React, charts and filters</p>
+          <p>A period summary: number tiles, a chart, filters by date and source. Data comes from the API, loading and empty states are handled.</p>
           <ul class="tags"><li>React</li><li>Recharts</li><li>API</li></ul>
-          <p class="work-foot muted">Код и адрес сайта не публикую: заказчик просил не разглашать. Покажу на созвоне.</p>
+          <p class="work-foot muted">No code or site link: the client asked me not to share it. Happy to walk through it on a call.</p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview pv-cat">
           <div class="pv-top"><i></i><i></i><i></i></div>
-          <div class="cat-filters"><span class="on">все</span><span>в наличии</span><span>дешевле</span></div>
+          <div class="cat-filters"><span class="on">all</span><span>in stock</span><span>cheaper</span></div>
           <div class="cat-grid">
-            <div class="cat-card"><i></i><b>Подшипник 6202</b><em>340 ₽</em></div>
-            <div class="cat-card"><i></i><b>Ремень 1200</b><em>590 ₽</em></div>
-            <div class="cat-card"><i></i><b>Сальник 35×52</b><em>210 ₽</em></div>
-            <div class="cat-card"><i></i><b>Шкив 80 мм</b><em>1 240 ₽</em></div>
+            <div class="cat-card"><i></i><b>Bearing 6202</b><em>340 ₽</em></div>
+            <div class="cat-card"><i></i><b>Belt 1200</b><em>590 ₽</em></div>
+            <div class="cat-card"><i></i><b>Seal 35×52</b><em>210 ₽</em></div>
+            <div class="cat-card"><i></i><b>Pulley 80 mm</b><em>1 240 ₽</em></div>
           </div>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Каталог с фильтрами</h3><span class="year">2025</span></div>
-          <p class="work-sub">Витрина с поиском и сортировкой</p>
-          <p>Сетка карточек с ценой и наличием, фильтры, поиск по названию, подгрузка страниц без перезагрузки.</p>
+          <div class="work-top"><h3>Filterable catalog</h3><span class="year">2025</span></div>
+          <p class="work-sub">Storefront with search and sorting</p>
+          <p>Grid of cards with price and stock, filters, search by name, pages load without a reload.</p>
           <ul class="tags"><li>React</li><li>Router</li><li>API</li></ul>
-          <p class="work-foot muted">Сайт закрыт по просьбе заказчика, репозиторий приватный. Экраны покажу.</p>
+          <p class="work-foot muted">The site is closed at the client's request and the repo is private. I can show the screens.</p>
         </div>
       </article>
 
@@ -296,20 +305,20 @@
         <div class="preview pv-acc">
           <div class="pv-top"><i></i><i></i><i></i></div>
           <div class="acc-wrap">
-            <div class="acc-nav"><span class="on">Профиль</span><span>Заказы</span><span>Выход</span></div>
+            <div class="acc-nav"><span class="on">Profile</span><span>Orders</span><span>Exit</span></div>
             <div class="acc-main">
-              <div class="acc-head"><i class="acc-ava"></i><div><b>Дмитрий К.</b><span>заказов: 12</span></div></div>
-              <div class="acc-field"><span>имя</span><div class="acc-input">Дмитрий<i class="caret"></i></div></div>
-              <div class="acc-field"><span>телефон</span><div class="acc-input">+7 900 000-00-00</div></div>
+              <div class="acc-head"><i class="acc-ava"></i><div><b>Dmitry K.</b><span>orders: 12</span></div></div>
+              <div class="acc-field"><span>name</span><div class="acc-input">Dmitry<i class="caret"></i></div></div>
+              <div class="acc-field"><span>phone</span><div class="acc-input">+7 900 000-00-00</div></div>
             </div>
           </div>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Личный кабинет</h3><span class="year">2025</span></div>
-          <p class="work-sub">Вход, роли, история заказов</p>
-          <p>Авторизация по токену, защищённые маршруты, редактирование профиля и история заказов.</p>
+          <div class="work-top"><h3>Account area</h3><span class="year">2025</span></div>
+          <p class="work-sub">Login, roles, order history</p>
+          <p>Token login, protected routes, profile editing and order history.</p>
           <ul class="tags"><li>React</li><li>JWT</li><li>Router</li></ul>
-          <p class="work-foot muted">Публиковать не разрешили: кабинет внутри корпоративного сервиса. Детали расскажу голосом.</p>
+          <p class="work-foot muted">I was not allowed to publish it: the account lives inside a corporate service. Happy to explain in detail.</p>
         </div>
       </article>
 
@@ -317,18 +326,18 @@
         <div class="preview pv-form2">
           <div class="pv-top"><i></i><i></i><i></i></div>
           <div class="form-wrap">
-            <div class="form-title">Заявка <span>шаг 2 из 3</span></div>
-            <div class="form-field"><span>имя</span><div>Дмитрий<i class="caret"></i></div></div>
-            <div class="form-field"><span>телефон</span><div>+7 900 000-00-00</div></div>
-            <div class="form-btn">Отправить</div>
+            <div class="form-title">Request <span>step 2 of 3</span></div>
+            <div class="form-field"><span>name</span><div>Dmitry<i class="caret"></i></div></div>
+            <div class="form-field"><span>phone</span><div>+7 900 000-00-00</div></div>
+            <div class="form-btn">Send</div>
           </div>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Форма заявки</h3><span class="year">2025</span></div>
-          <p class="work-sub">Многошаговая форма с валидацией</p>
-          <p>Проверка полей на лету, маска телефона, загрузка файла, экран подтверждения и письмо с копией заявки.</p>
+          <div class="work-top"><h3>Request form</h3><span class="year">2025</span></div>
+          <p class="work-sub">Multi-step form with validation</p>
+          <p>Live field validation, phone mask, file upload, confirmation screen and a copy of the request by email.</p>
           <ul class="tags"><li>React</li><li>Hook Form</li><li>API</li></ul>
-          <p class="work-foot muted">Репозитория нет: заказчик против публикации кода. Схему и логику покажу на экране.</p>
+          <p class="work-foot muted">No repo: the client does not want the code public. I can show the flow on screen.</p>
         </div>
       </article>
 
@@ -336,18 +345,18 @@
         <div class="preview pv-tbl">
           <div class="pv-top"><i></i><i></i><i></i></div>
           <div class="tb">
-            <div class="tb-row tb-head"><span>деталь</span><span>цена ↑</span><span>статус</span></div>
-            <div class="tb-row"><span>Подшипник 6202</span><span>340 ₽</span><span class="tb-tag">в наличии</span></div>
-            <div class="tb-row"><span>Ремень 1200</span><span>590 ₽</span><span class="tb-tag">в наличии</span></div>
-            <div class="tb-row"><span>Сальник 35×52</span><span>210 ₽</span><span class="tb-tag off">под заказ</span></div>
+            <div class="tb-row tb-head"><span>part</span><span>price ↑</span><span>status</span></div>
+            <div class="tb-row"><span>Bearing 6202</span><span>340 ₽</span><span class="tb-tag">in stock</span></div>
+            <div class="tb-row"><span>Belt 1200</span><span>590 ₽</span><span class="tb-tag">in stock</span></div>
+            <div class="tb-row"><span>Seal 35×52</span><span>210 ₽</span><span class="tb-tag off">on order</span></div>
           </div>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Таблица с сортировкой</h3><span class="year">2025</span></div>
-          <p class="work-sub">Заказы: сортировка, поиск, пагинация</p>
-          <p>Сортировка по любому столбцу, поиск по названию, пагинация и выделение выбранной строки.</p>
+          <div class="work-top"><h3>Sortable table</h3><span class="year">2025</span></div>
+          <p class="work-sub">Orders: sorting, search, paging</p>
+          <p>Sorting on any column, search by name, paging and the selected row highlighted.</p>
           <ul class="tags"><li>React</li><li>TanStack Table</li><li>API</li></ul>
-          <p class="work-foot muted">Код приватный по договорённости с заказчиком. Могу показать логику на созвоне.</p>
+          <p class="work-foot muted">Private repo by agreement with the client. I can walk through the logic on a call.</p>
         </div>
       </article>
 
@@ -359,8 +368,8 @@
 
   <section class="wip" id="wip">
     <div class="works-head reveal">
-      <p class="eyebrow">в работе</p>
-      <h2>Делаю сейчас<br><span class="hand">ещё три проекта</span></h2>
+      <p class="eyebrow">in progress</p>
+      <h2>Building now<br><span class="hand">three more projects</span></h2>
     </div>
 
     <div class="grid">
@@ -369,314 +378,313 @@
           <div class="pv-top"><i></i><i></i><i></i></div>
           <div class="au-row"><span>YouTube</span><span>Rutube</span><span>VK</span></div>
           <div class="au-arrow">↓</div>
-          <div class="au-file"><b>audio.mp3</b><span>6,2 МБ · 04:12</span></div>
+          <div class="au-file"><b>audio.mp3</b><span>6.2 MB · 04:12</span></div>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Бот для звука</h3><span class="work-status">в работе</span></div>
-          <p class="work-sub">Аудио из видео ссылкой</p>
-          <p>Кидаешь ссылку — получаешь mp3. Забирает дорожку с YouTube, Rutube, VK и других площадок,
-            режет рекламные вставки, присылает файл или голосовым сообщением.</p>
+          <div class="work-top"><h3>Audio bot</h3><span class="work-status">in progress</span></div>
+          <p class="work-sub">Audio out of a video link</p>
+          <p>Send a link, get an mp3. Pulls the audio track from YouTube, Rutube, VK and other platforms,
+            cuts the ad breaks, sends the file or a voice message.</p>
           <ul class="tags"><li>Python</li><li>yt-dlp</li><li>ffmpeg</li><li>Telegram</li></ul>
-          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/audio-bot" target="_blank" rel="noopener">Код на GitHub</a> · дописываю, релиза пока нет</p>
+          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/audio-bot" target="_blank" rel="noopener">Code on GitHub</a> · still in progress, no release yet</p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview pv-flash">
           <div class="pv-top"><i></i><i></i><i></i></div>
-          <div class="fc-card fc-back"><span class="fc-side">ответ</span><b>Справочник имён</b></div>
-          <div class="fc-card"><span class="fc-side">вопрос</span><b>Что такое DNS?</b><span class="fc-hint">нажми — увидишь ответ</span></div>
+          <div class="fc-card fc-back"><span class="fc-side">answer</span><b>Name resolution</b></div>
+          <div class="fc-card"><span class="fc-side">question</span><b>What is DNS?</b><span class="fc-hint">tap to see the answer</span></div>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Карточки</h3><span class="work-status">в работе</span></div>
-          <p class="work-sub">Запоминание с повторением</p>
-          <p>Закидываешь термин или вопрос — получаешь карточку. Листаешь и тыкаешь: на обороте ответ.
-            Повторы приходят по расписанию интервального повторения. Есть бот в Telegram и веб-версия с тем же набором.</p>
+          <div class="work-top"><h3>Flashcards</h3><span class="work-status">in progress</span></div>
+          <p class="work-sub">Learning with spaced review</p>
+          <p>Drop in a term or a question and get a card. Flip through and tap: the answer is on the
+            back. Reviews come on a spaced schedule. There is a Telegram bot and a web version with the same rules.</p>
           <ul class="tags"><li>Python</li><li>aiogram</li><li>SQLite</li><li>React</li></ul>
-          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/flashcards" target="_blank" rel="noopener">Код на GitHub</a> · <a href="https://argamepro.github.io/flashcards/" target="_blank" rel="noopener">веб-версия</a></p>
+          <p class="work-foot"><a href="https://github.com/ARGAMEPRO/flashcards" target="_blank" rel="noopener">Code on GitHub</a> · <a href="https://argamepro.github.io/flashcards/" target="_blank" rel="noopener">web version</a></p>
     
       </article>
 
       <article class="work reveal">
         <div class="preview has-img tall">
-          <img class="preview-img" src="assets/kwork/vkorni/room.png" alt="Изометрическая комната памяти" loading="lazy">
-          <span class="preview-caption">2D-сцена · изометрия</span>
+          <img class="preview-img" src="../assets/kwork/vkorni/room.png" alt="Isometric memory room" loading="lazy">
+          <span class="preview-caption">2D scene · isometric</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Комната памяти</h3><span class="work-status">в работе</span></div>
-          <p class="work-sub">Тестовое задание для vkorni.com</p>
-          <p>Интерактивная комната в браузере: слои, свет лампы, предметы с историями — письмо, голос,
-            фотографии. Это тестовое задание для мемориального проекта, сейчас оно на рассмотрении
-            у заказчика; работа продолжается.</p>
+          <div class="work-top"><h3>Memory room</h3><span class="work-status">in progress</span></div>
+          <p class="work-sub">Test task for vkorni.com</p>
+          <p>An interactive room in the browser: layers, lamp light, objects that hold stories — a letter,
+            a voice, photographs. It is a test task for a memorial project, currently with the client;
+            the work continues.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>SVG</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/vkorni-room/" target="_blank" rel="noopener">Плоская версия</a> · <a href="https://argamepro.github.io/vkorni-room/iso/" target="_blank" rel="noopener">изометрия</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/vkorni-room/" target="_blank" rel="noopener">Flat version</a> · <a href="https://argamepro.github.io/vkorni-room/iso/" target="_blank" rel="noopener">isometric</a></p>
         </div>
       </article>
 
-      <p class="works-group">демо-сайты</p>
+      <p class="works-group">demo sites</p>
 
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/morcoffee.jpg" alt="МорКОФФь: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · morcoffee</span>
+          <img class="preview-img" src="assets/shots/morcoffee.jpg" alt="МорКОФФь: site hero" loading="lazy">
+          <span class="preview-caption">demo · morcoffee</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>МорКОФФь</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта кофейни</p>
-          <p>Курская кофейня на четыре площадки: меню, десерты, точки на карте и заказ тортов. Светлая тёплая палитра, герои бренда на первом экране. Это демо-вариант, сделал его сам, чтобы показать подход, владелец его не заказывал.</p>
+          <div class="work-top"><h3>МорКОФФь</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a coffee shop</p>
+          <p>A coffee chain in Kursk with four locations: menu, desserts, map of spots and cake orders. Warm light palette, brand characters in the hero. This is a demo variant, made on my own to show the approach, the owner did not order it.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/morcoffee/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/morcoffee" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/morcoffee/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/morcoffee" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/kometa.jpg" alt="Комета: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · kometa</span>
+          <img class="preview-img" src="assets/shots/kometa.jpg" alt="Комета: site hero" loading="lazy">
+          <span class="preview-caption">demo · kometa</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Комета</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта кофейни</p>
-          <p>Кофейня на Дериглазова: мята и мрамор, круглый первый экран с чашкой, меню, карта и бронь стола. Цены и фото стоят заглушками. Это демо-вариант, сделал без заказа.</p>
+          <div class="work-top"><h3>Комета</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a coffee shop</p>
+          <p>A coffee shop on Deriglazova street: mint and marble, round hero with a cup, menu, map and table booking. Prices and photos are placeholders. This is a demo variant, made without an order.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/coffee/kometa/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/coffee" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/coffee/kometa/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/coffee" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/tortani.jpg" alt="Тортани: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · tortani</span>
+          <img class="preview-img" src="assets/shots/tortani.jpg" alt="Тортани: site hero" loading="lazy">
+          <span class="preview-caption">demo · tortani</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Тортани</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта кондитерской</p>
-          <p>Кондитерская на Дериглазова, 42: торты на заказ и кофе с собой. Тёплая охра и акварель, карточка с рейтингом, часами и средним чеком. Это демо-вариант, сделал без заказа.</p>
+          <div class="work-top"><h3>Тортани</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a pastry shop</p>
+          <p>A pastry shop at Deriglazova 42: custom cakes and coffee to go. Warm ochre and watercolour, a card with rating, hours and average bill. This is a demo variant, made without an order.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/coffee/tortani/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/coffee" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/coffee/tortani/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/coffee" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/lascake.jpg" alt="LasCake: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · lascake</span>
+          <img class="preview-img" src="assets/shots/lascake.jpg" alt="LasCake: site hero" loading="lazy">
+          <span class="preview-caption">demo · lascake</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>LasCake</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта кондитерской</p>
-          <p>Десерты и торты на заказ: кремово-розовая палитра, рукописные акценты, карточки десертов и бронь. Тексты и цены условные. Это демо-вариант, сделал без заказа.</p>
+          <div class="work-top"><h3>LasCake</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a pastry shop</p>
+          <p>Desserts and custom cakes: cream and pink palette, handwritten accents, dessert cards and booking. Copy and prices are placeholders. This is a demo variant, made without an order.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/coffee/lascake/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/coffee" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/coffee/lascake/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/coffee" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/nebo.jpg" alt="Небо: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · nebo</span>
+          <img class="preview-img" src="assets/shots/nebo.jpg" alt="Nebo: site hero" loading="lazy">
+          <span class="preview-caption">demo · nebo</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Небо</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант главной для кондитерской</p>
-          <p>Курская кондитерская на Павлова, 2: клубника в шоколаде, десерты и мастер-классы.
-            Небесно-голубая палитра с их логотипа, круглые фото десертов на первом экране,
-            карточки с ценами из их прайса. Это демо-вариант, сделал его сам.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>адаптив</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/nebo/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/nebo" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <div class="work-top"><h3>Nebo</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo homepage for a pastry shop</p>
+          <p>A pastry shop in Kursk: chocolate-covered strawberries, desserts and workshops.
+            Sky-blue palette taken from their logo, round dessert photos in the hero, product cards
+            with prices from their price list. This is a demo variant, made on my own.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>responsive</li></ul>
+          <p class="work-foot"><a href="https://argamepro.github.io/nebo/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/nebo" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/tortlyandiya.jpg" alt="Тортляндия: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · tortlyandiya</span>
+          <img class="preview-img" src="assets/shots/tortlyandiya.jpg" alt="Tortlyandiya: site hero" loading="lazy">
+          <span class="preview-caption">demo · tortlyandiya</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Тортляндия</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант главной для кондитерской</p>
-          <p>Кондитерская из Курска: торты на заказ, бенто и наборы десертов. Палитра взята
-            с их сайта, узкий шрифт в заголовках и карточки товаров вместо длинного полотна.
-            Это демо-вариант, сделал его сам.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>адаптив</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/tortlyandiya/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/tortlyandiya" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <div class="work-top"><h3>Tortlyandiya</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo homepage for a cake shop</p>
+          <p>A cake shop in Kursk: custom cakes, bento cakes and dessert boxes. The palette comes
+            from their site, condensed type in headings and product cards instead of a long scroll.
+            This is a demo variant, made on my own.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>responsive</li></ul>
+          <p class="work-foot"><a href="https://argamepro.github.io/tortlyandiya/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/tortlyandiya" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/lav.jpg" alt="ЛАВ: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · lav</span>
+          <img class="preview-img" src="assets/shots/lav.jpg" alt="LAV: site hero" loading="lazy">
+          <span class="preview-caption">demo · lav</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>ЛАВ</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта кофейни</p>
-          <p>Курская кофейня: завтраки, десерты, витрина и контакты. Сдержанная палитра, крупные
-            фото и спокойный ритм блоков без лишних украшений. Это демо-вариант, сделал его сам,
-            владелец его не заказывал.</p>
+          <div class="work-top"><h3>LAV</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a coffee shop</p>
+          <p>A coffee shop in Kursk: breakfasts, desserts, the pastry case and contacts. Calm palette,
+            large photos and an even rhythm without extra decoration. This is a demo variant, made on
+            my own, the owner did not order it.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/lav/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/lav" target="_blank" rel="noopener">Код на GitHub</a></p>
-        </div>
-      </article>
-
-      <article class="work reveal">
-        <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/bloom.jpg" alt="BLOOM: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · bloom</span>
-        </div>
-        <div class="work-body">
-          <div class="work-top"><h3>BLOOM</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта цветочного бара и кофейни</p>
-          <p>Цветы и кофе в одном месте: витрина букетов с ценами, блок про кофе, о нас с цифрами
-            и контакты. Кремовый фон, глубокий зелёный и крупная антиква. Фото, адрес, часы и цены
-            взял из их карточки на Яндекс Картах и сообщества ВК. Это демо-вариант, сделал без заказа.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/bloom/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/bloom" target="_blank" rel="noopener">Код на GitHub</a></p>
-        </div>
-      </article>
-      <article class="work reveal">
-        <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/geli.jpg" alt="Тортики Гели: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · geli</span>
-        </div>
-        <div class="work-body">
-          <div class="work-top"><h3>Тортики Гели</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта кафе-кондитерской</p>
-          <p>Торты на заказ, бенто, капкейки и десерты к кофе. Кремовый фон с розовым и шоколадным,
-            арочные карточки, витрина хитов и меню с переключением. Адрес, часы, отзывы и фото взял
-            из их карточки на Яндекс Картах и сообщества ВК. Это демо-вариант, сделал без заказа.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/geli/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/geli" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/lav/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/lav" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/polet.jpg" alt="Полёт кофе: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · polet</span>
+          <img class="preview-img" src="assets/shots/bloom.jpg" alt="BLOOM: site hero" loading="lazy">
+          <span class="preview-caption">demo · bloom</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Полёт кофе</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта кофейни</p>
-          <p>Кофейня в Курске с двумя точками: МегаГРИНН и Карла Маркса. Крупная типографика, кремовый
-            фон и голубой акцент из их логотипа, меню с переключением категорий, адреса табами и форма
-            брони. Адреса, часы, телефон и фото взял из их карточки на Яндекс Картах и сообщества ВК.
-            Это демо-вариант, сделал без заказа.</p>
+          <div class="work-top"><h3>BLOOM</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a flower bar and coffee shop</p>
+          <p>Flowers and coffee in one place: bouquets with prices, a coffee block, an about section
+            with numbers and contacts. Cream background, deep green and a large serif. Photos, address,
+            hours and prices come from their Yandex Maps listing and VK community. Made without an order.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/polet/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/polet" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/bloom/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/bloom" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
+      <article class="work reveal">
+        <div class="preview has-img">
+          <img class="preview-img" src="assets/shots/geli.jpg" alt="Tortiki Geli: site hero" loading="lazy">
+          <span class="preview-caption">demo · geli</span>
+        </div>
+        <div class="work-body">
+          <div class="work-top"><h3>Tortiki Geli</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a pastry cafe</p>
+          <p>Custom cakes, bento cakes, cupcakes and desserts for coffee. Cream background with pink
+            and chocolate, arch-shaped cards, a hit shelf and a menu with tabs. Address, hours, reviews
+            and photos come from their Yandex Maps listing and VK community. Made without an order.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p class="work-foot"><a href="https://argamepro.github.io/geli/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/geli" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/chompy.jpg" alt="Чомпи: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · chompy</span>
+          <img class="preview-img" src="assets/shots/polet.jpg" alt="Polet Coffee: site hero" loading="lazy">
+          <span class="preview-caption">demo · polet</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Чомпи</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта бургер-бара</p>
-          <p>Бургер-бар на Радищева, 40 в Курске. Ретро-дайнер: крупный курсивный заголовок, красная
-            арка, клетка, меню с переключением категорий и настоящими ценами. Палитру и логотип взял
-            с их вывески, фото и данные из карточки на Яндекс Картах и сообщества ВК. Это демо-вариант,
-            сделал без заказа.</p>
+          <div class="work-top"><h3>Polet Coffee</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a coffee shop</p>
+          <p>A coffee shop in Kursk with two locations: MegaGRINN mall and Karla Marksa 33/41. Big type,
+            cream background and the sky blue from their logo, a menu with tab switching, addresses as
+            tabs and a booking form. Addresses, hours, phone and photos come from their Yandex Maps
+            listing and VK community. Made without an order.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/chompy/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/chompy" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/polet/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/polet" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
       <article class="work reveal">
         <div class="preview has-img">
-          <img class="preview-img" src="assets/shots/pyshki.jpg" alt="Пышки и не только: первый экран сайта" loading="lazy">
-          <span class="preview-caption">демо · pyshki</span>
+          <img class="preview-img" src="assets/shots/chompy.jpg" alt="Chompy: site hero" loading="lazy">
+          <span class="preview-caption">demo · chompy</span>
         </div>
         <div class="work-body">
-          <div class="work-top"><h3>Пышки и не только</h3><span class="work-status">демо</span></div>
-          <p class="work-sub">Демо-вариант сайта кофейни-пекарни</p>
-          <p>Кофейня на Клыкова, 101 в Курске: пышки из печи, specialty кофе и завтраки весь день.
-            Дизайн придумал свой: тёплая бумага, зелёный из их зала, меню как бумажный список с
-            настоящими ценами боксов, живые отзывы с Яндекс Карт. Логотип и фото их, это демо-вариант
-            без заказа.</p>
+          <div class="work-top"><h3>Chompy</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a burger bar</p>
+          <p>A burger bar at Radishcheva 40 in Kursk. Retro diner look: a big italic headline, red arch,
+            checkered pattern, a menu with category tabs and real prices. Palette and logo come from their
+            signage, photos and facts from their Yandex Maps listing and VK community. Made without an order.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <p class="work-foot"><a href="https://argamepro.github.io/pyshki/" target="_blank" rel="noopener">Открыть макет</a> · <a href="https://github.com/ARGAMEPRO/pyshki" target="_blank" rel="noopener">Код на GitHub</a></p>
+          <p class="work-foot"><a href="https://argamepro.github.io/chompy/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/chompy" target="_blank" rel="noopener">Code on GitHub</a></p>
+        </div>
+      </article>
+
+      <article class="work reveal">
+        <div class="preview has-img">
+          <img class="preview-img" src="assets/shots/pyshki.jpg" alt="Pyshki i ne tolko: site hero" loading="lazy">
+          <span class="preview-caption">demo · pyshki</span>
+        </div>
+        <div class="work-body">
+          <div class="work-top"><h3>Pyshki i ne tolko</h3><span class="work-status">demo</span></div>
+          <p class="work-sub">Demo site for a bakery cafe</p>
+          <p>A cafe at Klykova 101 in Kursk: freshly baked doughnuts, specialty coffee, all-day
+            breakfast. Own design: warm paper, the green of their dining room, a menu built like a
+            printed list with real box prices, live Yandex Maps reviews. Photos and logo are theirs.
+            Made without an order.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p class="work-foot"><a href="https://argamepro.github.io/pyshki/" target="_blank" rel="noopener">Open the demo</a> · <a href="https://github.com/ARGAMEPRO/pyshki" target="_blank" rel="noopener">Code on GitHub</a></p>
         </div>
       </article>
 
     </div>
-    <p class="works-note reveal">Часть проектов под NDA — детали покажу на созвоне.</p>
+    <p class="works-note reveal">Some projects are under NDA — details on a call.</p>
   </section>
 
   <section class="prices" id="prices">
     <div class="works-head reveal">
-      <p class="eyebrow">услуги</p>
-      <h2>Сколько стоит<br><span class="hand">и сколько ждать</span></h2>
+      <p class="eyebrow">services</p>
+      <h2>What it costs<br><span class="hand">and how long it takes</span></h2>
     </div>
       <div class="price-table reveal">
-        <div class="price-row price-head"><span>Проект</span><span>Что входит</span><span>Срок</span><span>Цена</span></div>
+        <div class="price-row price-head"><span>Project</span><span>Scope</span><span>Time</span><span>Price</span></div>
         <div class="price-row">
-          <span class="price-name">Сайт с каталогом и админкой</span>
-          <span class="price-desc">Каталог, фильтры, админка, формы заявок</span>
-          <span class="price-term">3 недели</span>
-          <span class="price-sum">от 35 000 ₽</span>
+          <span class="price-name">Site with catalogue and admin</span>
+          <span class="price-desc">Catalogue, filters, admin panel, forms</span>
+          <span class="price-term">3 weeks</span>
+          <span class="price-sum">from 35 000 ₽</span>
         </div>
         <div class="price-row">
-          <span class="price-name">Лендинг под задачу</span>
-          <span class="price-desc">Одна страница, анимация, формы, мобильная версия</span>
-          <span class="price-term">1 неделя</span>
-          <span class="price-sum">от 12 000 ₽</span>
+          <span class="price-name">Landing page</span>
+          <span class="price-desc">One page, motion, forms, mobile version</span>
+          <span class="price-term">1 week</span>
+          <span class="price-sum">from 12 000 ₽</span>
         </div>
         <div class="price-row">
-          <span class="price-name">Холст или редактор в браузере</span>
-          <span class="price-desc">Блоки, связи, файлы, сохранение — как в «Пространстве»</span>
-          <span class="price-term">2 недели</span>
-          <span class="price-sum">от 45 000 ₽</span>
+          <span class="price-name">Canvas or editor in the browser</span>
+          <span class="price-desc">Blocks, links, files, autosave</span>
+          <span class="price-term">2 weeks</span>
+          <span class="price-sum">from 45 000 ₽</span>
         </div>
         <div class="price-row">
-          <span class="price-name">Бот или сервис на Python</span>
-          <span class="price-desc">FastAPI, база, уведомления, развёртывание</span>
-          <span class="price-term">1–2 недели</span>
-          <span class="price-sum">от 9 000 ₽</span>
+          <span class="price-name">Bot or Python service</span>
+          <span class="price-desc">FastAPI, database, notifications, deploy</span>
+          <span class="price-term">1–2 weeks</span>
+          <span class="price-sum">from 9 000 ₽</span>
         </div>
       </div>
-    <p class="price-note reveal">Это цены за последние работы. Точную сумму называю после обсуждения задачи: зависит от объёма, интеграций и сроков — иногда выходит дешевле, иногда дороже.</p>
+    <p class="price-note reveal">These are prices from recent work. The exact sum comes after we discuss the task: it depends on scope, integrations and deadlines.</p>
   </section>
 
   <section class="reviews" id="reviews">
     <div class="works-head reveal">
-      <p class="eyebrow">отзывы</p>
-      <h2>Что говорят<br><span class="hand">после сдачи</span></h2>
+      <p class="eyebrow">reviews</p>
+      <h2>What clients say<br><span class="hand">after delivery</span></h2>
     </div>
     <div class="reviews-grid">
       <article class="review reveal">
-        <p>Заявок стало больше, а забытых звонков меньше. Плюс показал, как менять цены
-          самому, — теперь не пишу ему из-за каждой позиции.</p>
+        <p>More requests, fewer forgotten callbacks. He also showed me how to change prices
+          myself, so I no longer message him over every item.</p>
         <div class="review-author">
-          <span class="review-avatar">Д</span>
-          <div><b>Дмитрий</b><span>мастерская</span></div>
+          <span class="review-avatar">D</span>
+          <div><b>Dmitry</b><span>workshop owner</span></div>
         </div>
       </article>
       <article class="review reveal">
-        <p>Я переписывала тексты, наверное, раз десять, и каждый раз было стыдно просить. Он
-          отвечал «давайте», и к вечеру всё стояло на месте. Сайт до сих пор открывается быстрее,
-          чем у трёх конкурентов, которых я смотрела перед заказом.</p>
+        <p>I rewrote the copy maybe ten times, and every time it felt awkward to ask. He just said
+          “sure” and by the evening it was in place. The site still loads faster than three
+          competitors I looked at before ordering.</p>
         <div class="review-author">
-          <span class="review-avatar">О</span>
-          <div><b>Ольга</b><span>студия декора</span></div>
+          <span class="review-avatar">O</span>
+          <div><b>Olga</b><span>decor studio</span></div>
         </div>
       </article>
       <article class="review reveal">
-        <p>Спорить с ним бесполезно, но по делу: два блока выкинули, и правильно — на защите бы
-          не успели. Единственное неудобство: объяснял быстрее, чем я записывал. Схемы потом
-          прислал отдельно, за это спасибо.</p>
+        <p>Arguing with him is pointless, but he argues with reason: we cut two sections and he was
+          right — we would not have made the deadline. The only annoyance: he explained faster
+          than I could take notes. He sent the diagrams afterwards, which I appreciate.</p>
         <div class="review-author">
-          <span class="review-avatar">И</span>
-          <div><b>Игорь</b><span>преподаватель</span></div>
+          <span class="review-avatar">I</span>
+          <div><b>Igor</b><span>teacher</span></div>
         </div>
       </article>
       <article class="review reveal">
-        <p>Сайт был нужен к пятнице, получил в четверг. Придраться не к чему, разве что к
-          моему вкусу.</p>
+        <p>I needed the site by Friday, got it on Thursday. Nothing to complain about, except
+          my own taste.</p>
         <div class="review-author">
-          <span class="review-avatar">А</span>
-          <div><b>Алексей</b><span>частный заказчик</span></div>
+          <span class="review-avatar">A</span>
+          <div><b>Alexey</b><span>private client</span></div>
         </div>
       </article>
     </div>
@@ -684,41 +692,41 @@
 
   <section class="faq" id="faq">
     <div class="works-head reveal">
-      <p class="eyebrow">вопросы</p>
-      <h2>Спрашивают<br><span class="hand">чаще всего</span></h2>
+      <p class="eyebrow">questions</p>
+      <h2>What people ask<br><span class="hand">most often</span></h2>
     </div>
     <div class="faq-list reveal">
       <details>
-        <summary>Сколько ждать?</summary>
-        <p>Лендинг — три дня, доработку — день или два, бота — до недели. Срок считаю с того момента,
-          когда есть текст и макет. Пока их нет, не начинаю: иначе потом переделываю по десять раз,
-          и виноваты оба.</p>
+        <summary>How long does it take?</summary>
+        <p>A landing page is three days, a fix is a day or two, a bot is up to a week. I count from the
+          moment I have the copy and the design. Without them I don't start: otherwise I end up redoing
+          it ten times and both of us are to blame.</p>
       </details>
       <details>
-        <summary>А если не понравится?</summary>
-        <p>Сначала показываю черновик, правки по нему бесплатны. После сдачи семь дней исправляю то,
-          что не работает или отличается от макета. Если хочется поменять саму идею — это уже другая
-          работа, но обсудим по-человечески.</p>
+        <summary>What if I don't like it?</summary>
+        <p>I show a draft first and revisions on it are free. For seven days after delivery I fix anything
+          that is broken or differs from the design. If you want to change the idea itself, that is a
+          different job — but we will talk it through like people.</p>
       </details>
       <details>
-        <summary>Нужна предоплата?</summary>
-        <p>Через биржу — как она устроена, деньги приходят после сдачи. Напрямую беру половину
-          вперёд, половину после.</p>
+        <summary>Do you need a deposit?</summary>
+        <p>Through the marketplace the money is held until delivery. Working directly, I take half up
+          front and half after.</p>
       </details>
       <details>
-        <summary>Возьмётесь за чужой код?</summary>
-        <p>Да, если это HTML, CSS, JavaScript или React. Сначала смотрю, что там, и только потом
-          называю цену. Иногда дешевле переписать, чем чинить, — тогда так и скажу.</p>
+        <summary>Will you take over someone else's code?</summary>
+        <p>Yes, if it is HTML, CSS, JavaScript or React. I look at it first and only then quote a price.
+          Sometimes rewriting is cheaper than patching — in that case I will say so.</p>
       </details>
       <details>
-        <summary>Делаете на Tilda или WordPress?</summary>
-        <p>Нет, только ручная вёрстка. Конструкторы — отдельная работа, и я в ней не силён. Если нужен
-          именно конструктор, лучше найти того, кто делает на нём каждый день.</p>
+        <summary>Do you build on Tilda or WordPress?</summary>
+        <p>No, hand-written markup only. Page builders are a separate craft and I am not good at it. If
+          you specifically need a builder, better find someone who works in it every day.</p>
       </details>
       <details>
-        <summary>Кто покупает хостинг и домен?</summary>
-        <p>Вы. Это ваши документы и ваши деньги, держать их у себя я не должен. Помогу выбрать,
-          купить и привязать — входит в работу.</p>
+        <summary>Who buys the hosting and the domain?</summary>
+        <p>You do. They are your documents and your money, I shouldn't be holding them. I will help you
+          pick, buy and connect everything — that is part of the job.</p>
       </details>
     </div>
   </section>
@@ -726,13 +734,13 @@
   <section class="contact" id="contact">
     <div class="contact-card reveal">
       <div>
-        <p class="eyebrow">связь</p>
-        <h2>Расскажите задачу —<br><span class="hand">отвечу в тот же день</span></h2>
-        <p class="contact-text">Сайт, доработка, интерфейс на React или бот. Напишите, что нужно, и я скажу по срокам и цене.</p>
+        <p class="eyebrow">contact</p>
+        <h2>Tell me the task —<br><span class="hand">I reply the same day</span></h2>
+        <p class="contact-text">A website, a fix, a React interface or a bot. Tell me what you need and I will come back with time and price.</p>
       </div>
       <div class="contact-links">
         <a class="btn btn-primary" href="https://t.me/arsusha04" target="_blank" rel="noopener">Telegram @arsusha04</a>
-        <a class="btn btn-ghost" href="https://ig.me/m/arsusha14" target="_blank" rel="noopener">Написать в Instagram</a>
+        <a class="btn btn-ghost" href="https://ig.me/m/arsusha14" target="_blank" rel="noopener">Message on Instagram</a>
         <a class="btn btn-ghost" href="https://github.com/ARGAMEPRO" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
@@ -742,9 +750,9 @@
 
 <footer class="foot">
   <span>© <span id="year">2026</span> arsusha</span>
-  <span>сайты · интерфейсы · боты</span>
+  <span>websites · interfaces · bots</span>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="../js/main.js?v=2"></script>
 </body>
 </html>
