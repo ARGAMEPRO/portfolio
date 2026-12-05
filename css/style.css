@@ -725,7 +725,7 @@ button.btn{font:inherit;font-weight:600;cursor:pointer}
   opacity:0;filter:blur(7px);transform:translateY(14px) scale(.985);
   animation:bootMark .9s cubic-bezier(.22,1,.36,1) .16s forwards;
 }
-.boot-mark span{color:#f3f4f7}
+.boot-mark img{display:block;width:clamp(220px,30vw,400px);height:auto;margin:0 auto}
 .boot-bar{width:170px;height:1px;background:rgba(255,255,255,.14);margin:26px auto 0;overflow:hidden}
 .boot-bar i{display:block;height:1px;width:0;background:#f3f4f7;animation:bootBar 1.15s cubic-bezier(.5,0,.2,1) .12s forwards}
 .boot-note{
